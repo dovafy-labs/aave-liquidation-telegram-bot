@@ -50,6 +50,15 @@ Try your own numbers locally in your browser (strict CSP `connect-src 'none'`, n
 
 ---
 
+## Live Bot Output (Unedited Telegram Captures)
+
+| Stress-Test & Exact Rescue Math (`/simulate -20`) | Top 5 Cross-Exchange Funding Arbitrage (`/funding`) |
+| :---: | :---: |
+| ![GuardPulse Bot Stress Test -20% Card](assets/tg-simulate-card.png) | ![GuardPulse Bot Top 5 Funding Arbitrage Card](assets/tg-funding-card.png) |
+| Computes exact debt repayment (`$6,628.58` vs `$13,531.40` collateral — **51% capital saved**) with one-tap SafePerp, ClearGas, and Aave v3 links. | Stability-ranked Top 5 perp spreads with Net APR, Open Interest, break-even hours, 24h/7d averages, and prefilled Hyperliquid orders. |
+
+---
+
 ## Quick Start (10 Seconds, Zero Signup)
 
 1. Open **[@DovafyGuardPulseBot](https://t.me/DovafyGuardPulseBot?start=gh)** in a private Telegram chat.
