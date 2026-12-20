@@ -34,8 +34,12 @@ Given effective collateral $E = \text{HF} \times D$ and debt $D$, restoring Heal
 | **Repay Debt** | **`$14,507`** | **45% less capital (`$12,030` saved)** |
 | Add Collateral | `$26,537` | Baseline |
 
-Try your own numbers locally in your browser (strict CSP `connect-src 'none'`, nothing leaves your device):  
-👉 **[Interactive Debt Repay vs. Collateral Calculator](https://guardpulse.dovafy.com/#calculator)**
+Try your own numbers locally in your browser (strict CSP `connect-src 'none'`, nothing leaves your device):
+- **[Aave v3 Liquidation & Health Factor Calculator](https://guardpulse.dovafy.com/calculators/aave-v3-liquidation-calculator?utm_source=github)**
+- **[Morpho Blue LLTV & LIF Calculator](https://guardpulse.dovafy.com/calculators/morpho-blue-liquidation-calculator?utm_source=github)**
+- **[Compound v3 (Comet) Liquidation Calculator](https://guardpulse.dovafy.com/calculators/compound-v3-health-factor-calculator?utm_source=github)**
+- **[Repay Debt vs. Add Collateral Math Guide](https://guardpulse.dovafy.com/calculators/repay-vs-add-collateral?utm_source=github)**
+- **[Live Cross-Exchange Perp Funding Arbitrage Leaderboard](https://guardpulse.dovafy.com/funding-rates?utm_source=github)**
 
 ---
 
